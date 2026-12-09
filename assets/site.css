@@ -43,6 +43,8 @@ body {
   overflow-x: hidden;
 }
 img { max-width: 100%; height: auto; display: block; }
+main:not(.wrap) { overflow-x: hidden; }
+@supports (overflow: clip) { main:not(.wrap) { overflow-x: clip; } }
 a { color: var(--gold-2); text-underline-offset: 3px; }
 a:hover { color: var(--gold-3); }
 :focus-visible { outline: 2px solid var(--gold-2); outline-offset: 3px; border-radius: 4px; }
@@ -138,7 +140,7 @@ p { margin: 0 0 1em; }
   transform: translateX(-120%); animation: parilti 5.5s ease-in-out 1.6s infinite; }
 @keyframes parilti { 0%, 60% { transform: translateX(-120%); } 85%, 100% { transform: translateX(120%); } }
 .rozet svg { width: 34px; height: 34px; flex: none; color: var(--gold-2); }
-.rozet small { display: block; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--gold-2); }
+.rozet small { display: block; font-size: 13px; letter-spacing: .06em; color: var(--gold-2); }
 .rozet strong { display: block; font: 700 21px/1.1 var(--serif); }
 .dugme { display: inline-flex; align-items: center; gap: 10px; padding: 15px 26px; border-radius: 999px; font-weight: 700; text-decoration: none; letter-spacing: .02em;
   color: #2a1606; background: var(--gilt); box-shadow: 0 10px 30px rgba(216,172,74,.28), inset 0 -2px 0 rgba(0,0,0,.18); transition: transform .2s, box-shadow .2s; }
