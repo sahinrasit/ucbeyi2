@@ -352,7 +352,8 @@ p { margin: 0 0 1em; }
 .belge-sayfa main { padding: 110px 0 70px; }
 .doc { max-width: 860px; margin: 0 auto; background: linear-gradient(180deg, var(--parch), #f1e2bd); color: var(--ink); border-radius: 10px; position: relative;
   padding: clamp(26px, 5vw, 60px) clamp(20px, 5vw, 64px); box-shadow: 0 0 0 1px #c9a55a, 0 0 0 7px #2a1a0a, 0 0 0 8px var(--gold), 0 40px 90px rgba(0,0,0,.6);
-  font-size: 17.5px; line-height: 1.65; }
+  font-size: 17.5px; line-height: 1.65; overflow-wrap: break-word; }
+.doc a { overflow-wrap: anywhere; }
 .doc h1 { font-size: clamp(34px, 5vw, 50px); color: #4a0f08; margin-bottom: .35em; }
 .doc h2 { font-size: clamp(26px, 3.4vw, 34px); color: #4a0f08; margin-top: 1.6em; padding-top: .6em; border-top: 1px solid rgba(122,87,17,.3); }
 .doc h3 { font-size: 24px; color: #4a0f08; margin-top: 1.3em; }
