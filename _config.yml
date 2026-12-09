@@ -1,0 +1,18 @@
+# Uç Beyi 2 tanıtım sitesi (GitHub Pages, sahinrasit/ucbeyi2, main dalı, kök). Kaynak: Unity deposunda site/; yayın: tools/site_yayinla.sh
+# Ana sayfa (index.html) ve İngilizce sayfa (en/index.html) düz HTML'dir, Jekyll onlara dokunmaz. Belgeler (destek, gizlilik, sartlar ve
+# en/support, en/privacy, en/terms) Markdown'dır ve _layouts/belge.html ile çizilir. Adresler kalıcıdır: App Store Connect bunlara bağlanır.
+title: "Uç Beyi 2"
+description: "Uç Beyi 2: Osmanlı Savaş Oyunu — destek, gizlilik politikası ve kullanım şartları"
+lang: tr
+url: "https://sahinrasit.github.io"
+baseurl: "/ucbeyi2"
+markdown: kramdown
+kramdown:
+  auto_ids: true
+exclude:
+  - README.md
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: belge
