@@ -10,7 +10,7 @@
 {%- if page.karsi %}
 <link rel="alternate" hreflang="{% if en %}tr{% else %}en{% endif %}" href="{{ page.karsi | absolute_url }}">
 {%- endif %}
-<meta name="theme-color" content="#070b1a">
+<meta name="theme-color" content="#060a18">
 <meta name="color-scheme" content="dark">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Uç Beyi 2">
@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/favicon-32.png' | relative_url }}">
 <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v=2">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v=3">
 </head>
 <body class="belge-sayfa">
 <a class="skip" href="#icerik">{% if en %}Skip to content{% else %}İçeriğe geç{% endif %}</a>
@@ -41,7 +41,10 @@
       {%- endif %}
     </nav>
     {%- if page.karsi %}
-    <a class="lang" href="{{ page.karsi | relative_url }}" hreflang="{% if en %}tr{% else %}en{% endif %}" lang="{% if en %}tr{% else %}en{% endif %}">{% if en %}TR{% else %}EN{% endif %}</a>
+    <div class="dil" role="group" aria-label="{% if en %}Language{% else %}Dil{% endif %}">
+      {%- if en %}<a href="{{ page.karsi | relative_url }}" hreflang="tr" lang="tr">TR</a><span lang="en" aria-current="page">EN</span>
+      {%- else %}<span lang="tr" aria-current="page">TR</span><a href="{{ page.karsi | relative_url }}" hreflang="en" lang="en">EN</a>{%- endif %}
+    </div>
     {%- endif %}
     <details class="menu">
       <summary aria-label="{% if en %}Menu{% else %}Menü{% endif %}"><span></span></summary>
@@ -61,9 +64,11 @@
     </details>
   </div>
 </header>
+<div class="belge-bas" aria-hidden="true"><img src="{{ '/assets/img/acilis-zemin-1100.webp' | relative_url }}" alt="" width="1100" height="619"></div>
 <main id="icerik" class="wrap">
   <svg class="doc-sus" viewBox="0 0 220 26" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.2"><path d="M0 13h78M142 13h78"/><path d="M84 13c6-8 14-8 18 0-4 8-12 8-18 0zM136 13c-6-8-14-8-18 0 4 8 12 8 18 0z"/></g><g transform="translate(110 13)"><g fill="none" stroke="currentColor" stroke-width="1.4"><rect x="-7" y="-7" width="14" height="14"/><rect x="-7" y="-7" width="14" height="14" transform="rotate(45)"/></g><circle r="2.6" fill="currentColor"/></g><path d="M70 13l4-4 4 4-4 4zM142 13l4-4 4 4-4 4z" fill="currentColor"/></svg>
   <article class="doc">
+    <i class="kose k1" aria-hidden="true"></i><i class="kose k2" aria-hidden="true"></i><i class="kose k3" aria-hidden="true"></i><i class="kose k4" aria-hidden="true"></i>
 {{ content }}
   </article>
 </main>
@@ -71,22 +76,34 @@
   <div class="wrap cols">
     <div>
       <p><b>{% if en %}Uç Beyi 2: Ottoman Empire{% else %}Uç Beyi 2: Osmanlı Savaş Oyunu{% endif %}</b></p>
-      <small>© 2026 Sema Şahin · Türkiye</small>
+      <small>{% if en %}The founding saga of the Ottomans, for iPhone and iPad.{% else %}Osmanlı’nın kuruluş destanı; iPhone ve iPad için.{% endif %}</small>
     </div>
-    <div>
-      <nav aria-label="{% if en %}Documents{% else %}Belgeler{% endif %}">
+    <div lang="tr">
+      <h2>Türkçe</h2>
+      <nav aria-label="Belgeler">
         <a href="{{ '/' | relative_url }}">Ana sayfa</a>
         <a href="{{ '/destek/' | relative_url }}">Destek</a>
         <a href="{{ '/gizlilik/' | relative_url }}">Gizlilik Politikası</a>
         <a href="{{ '/sartlar/' | relative_url }}">Kullanım Şartları</a>
-        <a href="{{ '/en/support/' | relative_url }}" lang="en">Support</a>
-        <a href="{{ '/en/privacy/' | relative_url }}" lang="en">Privacy Policy</a>
-        <a href="{{ '/en/terms/' | relative_url }}" lang="en">Terms of Use</a>
+      </nav>
+    </div>
+    <div lang="en">
+      <h2>English</h2>
+      <nav aria-label="Documents">
+        <a href="{{ '/en/' | relative_url }}">Home</a>
+        <a href="{{ '/en/support/' | relative_url }}">Support</a>
+        <a href="{{ '/en/privacy/' | relative_url }}">Privacy Policy</a>
+        <a href="{{ '/en/terms/' | relative_url }}">Terms of Use</a>
       </nav>
     </div>
     <div>
+      <h2>{% if en %}Contact{% else %}İletişim{% endif %}</h2>
       <p><a href="mailto:semasahin3527@gmail.com">semasahin3527@gmail.com</a></p>
       <small>{% if en %}This site uses no cookies and does not track visitors.{% else %}Bu site çerez kullanmaz ve ziyaretçileri izlemez.{% endif %}</small>
+    </div>
+    <div class="telif">
+      <span>© 2026 Sema Şahin · {% if en %}Türkiye{% else %}Türkiye{% endif %}</span>
+      <span>{% if en %}Apple, App Store, iPhone, iPad and Game Center are trademarks of Apple Inc.{% else %}Apple, App Store, iPhone, iPad ve Game Center, Apple Inc.’in ticari markalarıdır.{% endif %}</span>
     </div>
   </div>
 </footer>

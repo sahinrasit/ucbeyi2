@@ -23,13 +23,14 @@ English or Turkish.
 
 ### How do I get my purchases back on a new device or after reinstalling?
 
-Signed in with the Apple ID you bought with, open the **Treasury** (<i lang="tr">Hazine</i>) in the Game and tap **“Restore purchases”**
+Signed in with the Apple ID you bought with, go to the Game’s **Settings → Store and purchases** row (<i lang="tr">Ayarlar → Mağaza ve satın almalar</i>)
+or open the **Treasury** (<i lang="tr">Hazine</i>), and tap **“Restore purchases”**
 (<i lang="tr">Satın almaları geri yükle</i>). Permanent items (outfits, permanent builders, hero packs) and an active **Dynasty Charter**
 subscription come back. Consumables such as akçe purses and bundles are not restored; what they gave stays in your save.
 
 ### I was charged but did not receive the item.
 
-Close and reopen the Game: pending deliveries complete at launch. If it still has not arrived, tap “Restore purchases” in the Treasury. If
+Close and reopen the Game: pending deliveries complete at launch. If it still has not arrived, tap “Restore purchases” in Settings or in the Treasury. If
 that does not help, write to us with the product name and the order ID from Apple’s receipt.
 
 ### How do I cancel the Dynasty Charter subscription?

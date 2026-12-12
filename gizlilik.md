@@ -8,7 +8,7 @@ description: "Uç Beyi 2: Osmanlı Savaş Oyunu gizlilik politikası: hangi veri
 # Gizlilik Politikası
 
 <p class="ust-not"><b>Uç Beyi 2: Osmanlı Savaş Oyunu</b> (App Store’daki İngilizce adıyla <i>Uç Beyi 2: Ottoman Empire</i>; “Oyun”)<br>
-<b>Yürürlük tarihi:</b> 9 Aralık 2026<br>
+<b>Yürürlük tarihi:</b> 12 Aralık 2026 (ilk sürüm 9 Aralık 2026; Apple Game Center bölümü eklendi)<br>
 <b>Yayıncı (veri sorumlusu):</b> Sema Şahin, Türkiye<br>
 <b>İletişim:</b> <a href="mailto:semasahin3527@gmail.com">semasahin3527@gmail.com</a><br>
 <a href="../en/privacy/" lang="en">English version</a> · <a href="../sartlar/">Kullanım Şartları</a> · <a href="../destek/">Destek</a></p>
@@ -20,7 +20,8 @@ description: "Uç Beyi 2: Osmanlı Savaş Oyunu gizlilik politikası: hangi veri
   verilerini reklam için kullanmaz, satmaz, veri simsarlarıyla paylaşmaz.
 - Cihazından çıkan veriler yalnız şu işler içindir: kaydını bulutta yedeklemek (Unity), uygulama içi satın almaları ve aboneliği
   yürütmek (Apple, Unity, RevenueCat), oyunu iyileştirmek için **anonim kullanım ölçümü** (Google Analytics for Firebase; oyunun
-  ayarlarından kapatılabilir) ve izin verirsen **bildirim** göndermek (Firebase Cloud Messaging).
+  ayarlarından kapatılabilir), izin verirsen **bildirim** göndermek (Firebase Cloud Messaging) ve Game Center’a giriş yaptıysan
+  başarılarını ve sıralama skorlarını Apple’a bildirmek (Apple Game Center).
 - Ödeme bilgilerin (kart vb.) bize hiç gelmez; ödemeyi Apple alır.
 
 ## 1. Cihazında tutulan bilgiler
@@ -97,6 +98,16 @@ RevenueCat’in gizlilik politikası: <https://www.revenuecat.com/privacy>
 
 Google’ın gizlilik politikası: <https://policies.google.com/privacy> · Firebase gizlilik ve güvenlik: <https://firebase.google.com/support/privacy>
 
+### 2.5 Apple Game Center (Apple Inc.)
+
+- iOS’ta Game Center’a giriş yaptıysan oyun, kazandığın **başarıları** ve **sıralama skorlarını** (şeref puanı gibi oyun içi sayılar)
+  Apple’ın Game Center hizmetine bildirir. Game Center’a giriş yapmak zorunlu değildir; giriş yoksa bir şey gönderilmez.
+- Game Center’daki takma adın ve skorun, Apple’ın ayarlarına göre sıralamalarda öbür oyunculara görünebilir. Bu verileri Apple işler.
+- Game Center oyuncu kimliğin oyunun bulut kaydına, Firebase’e ya da RevenueCat’e gönderilmez.
+- Game Center’ı iOS **Ayarlar → Game Center** bölümünden yönetebilir ya da kapatabilirsin.
+
+Apple’ın gizlilik politikası: <https://www.apple.com/legal/privacy/>
+
 ## 3. Satın almalar ve abonelik
 
 Oyunda isteğe bağlı satın almalar vardır (akçe keseleri, paketler, kılıklar, kalıcı ustalar ve aylık **Hanedan Beratı** aboneliği).
@@ -108,7 +119,8 @@ kayıtları yukarıdaki § 2.2 ve § 2.3’te yazılı hizmetlerde işlenir.
 - Reklam ve reklam ağları yoktur. Veriler reklam ya da **izleme (tracking)** için kullanılmaz, satılmaz, veri simsarlarıyla paylaşılmaz.
 - Reklam kimliği (IDFA) okunmaz; App Tracking Transparency izni istenmez.
 - Rehberine, fotoğraflarına, kamerana, mikrofonuna ya da **kesin konumuna** erişilmez.
-- Oyunda sohbet, mesajlaşma ya da başka oyunculara gösterilen içerik yoktur; yazdığın adlar yalnız senin kaydında durur.
+- Oyunda sohbet ya da mesajlaşma yoktur; yazdığın Bey ve beylik adları yalnız senin kaydında durur. Başka oyuncuların görebileceği tek
+  şey, Game Center’a giriş yaptıysan, Apple’ın Game Center sıralamalarındaki takma adın ve skorundur (§ 2.5).
 
 ## 5. Hukuki dayanak ve yurt dışına aktarım
 

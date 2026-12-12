@@ -20,13 +20,14 @@ gün içinde Türkçe ya da İngilizce yanıtlarız.
 
 ### Satın aldıklarımı yeni cihaza ya da yeniden kurduğum oyuna nasıl getiririm?
 
-Satın almayı yaptığın Apple Kimliği ile giriş yapmış olarak oyunda **Hazine**’yi aç ve **“Satın almaları geri yükle”**ye dokun. Kalıcı
+Satın almayı yaptığın Apple Kimliği ile giriş yapmış olarak oyunda **Ayarlar → Mağaza ve satın almalar** satırındaki (ya da **Hazine**’deki)
+**“Satın almaları geri yükle”**ye dokun. Kalıcı
 ürünler (kılıklar, kalıcı ustalar, kahraman paketleri) ve süren **Hanedan Beratı** aboneliği geri gelir. Akçe keseleri ve paketler gibi
 tüketilen ürünler geri yüklenmez; karşılıkları kaydında durur.
 
 ### Ödeme alındı ama ürün gelmedi.
 
-Oyunu kapatıp yeniden aç: bekleyen teslimler açılışta tamamlanır. Gelmediyse Hazine’de “Satın almaları geri yükle”ye dokun. Yine
+Oyunu kapatıp yeniden aç: bekleyen teslimler açılışta tamamlanır. Gelmediyse Ayarlar’da ya da Hazine’de “Satın almaları geri yükle”ye dokun. Yine
 çözülmezse ürünün adı ve Apple makbuzundaki sipariş numarasıyla bize yaz.
 
 ### Hanedan Beratı aboneliğini nasıl iptal ederim?

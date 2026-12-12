@@ -9,7 +9,7 @@ description: "Uç Beyi 2: Ottoman Empire privacy policy: what data is processed,
 # Privacy Policy
 
 <p class="ust-not"><b>Uç Beyi 2: Ottoman Empire</b> (Turkish App Store name <i lang="tr">Uç Beyi 2: Osmanlı Savaş Oyunu</i>; the “Game”)<br>
-<b>Effective date:</b> 9 December 2026<br>
+<b>Effective date:</b> 12 December 2026 (first version 9 December 2026; Apple Game Center section added)<br>
 <b>Publisher (data controller):</b> Sema Şahin, Türkiye<br>
 <b>Contact:</b> <a href="mailto:semasahin3527@gmail.com">semasahin3527@gmail.com</a><br>
 <a href="../../gizlilik/" lang="tr">Türkçe</a> · <a href="../terms/">Terms of Use</a> · <a href="../support/">Support</a></p>
@@ -22,7 +22,8 @@ description: "Uç Beyi 2: Ottoman Empire privacy policy: what data is processed,
   App Tracking Transparency permission, and does not use, sell or share your data for advertising or with data brokers.
 - Data leaves your device only to back up your save in the cloud (Unity), to run in-app purchases and the subscription (Apple, Unity,
   RevenueCat), for **anonymous usage measurement** that helps us improve the Game (Google Analytics for Firebase; can be switched off in
-  the Game’s settings) and, if you allow it, to send **notifications** (Firebase Cloud Messaging).
+  the Game’s settings), if you allow it, to send **notifications** (Firebase Cloud Messaging), and, if you are signed in to Game Center,
+  to report your achievements and leaderboard scores to Apple (Apple Game Center).
 - Your payment details (card etc.) never reach us; Apple takes the payment.
 
 ## 1. Information kept on your device
@@ -98,6 +99,16 @@ RevenueCat’s privacy policy: <https://www.revenuecat.com/privacy>
 
 Google’s privacy policy: <https://policies.google.com/privacy> · Firebase privacy and security: <https://firebase.google.com/support/privacy>
 
+### 2.5 Apple Game Center (Apple Inc.)
+
+- If you are signed in to Game Center on iOS, the Game reports the **achievements** you earn and your **leaderboard scores** (in-game
+  numbers such as honour points) to Apple’s Game Center service. Signing in to Game Center is optional; if you are not signed in, nothing is sent.
+- Your Game Center nickname and score may be visible to other players on leaderboards, depending on Apple’s settings. Apple processes this data.
+- Your Game Center player ID is not sent to the Game’s cloud save, to Firebase or to RevenueCat.
+- You can manage or turn off Game Center in iOS **Settings → Game Center**.
+
+Apple’s privacy policy: <https://www.apple.com/legal/privacy/>
+
 ## 3. Purchases and the subscription
 
 The Game offers optional purchases (akçe purses, bundles, outfits, permanent builders and the monthly **Dynasty Charter** subscription).
@@ -109,7 +120,8 @@ Purchase records are processed by the services in § 2.2 and § 2.3.
 - No ads or ad networks. Data is not used for advertising or **tracking**, not sold, and not shared with data brokers.
 - The advertising identifier (IDFA) is not read; no App Tracking Transparency permission is requested.
 - No access to your contacts, photos, camera, microphone or **precise location**.
-- There is no chat, messaging or content shown to other players; the names you type stay in your own save.
+- There is no chat or messaging; the Bey and beylik names you type stay in your own save. The only thing other players can see is, if you
+  are signed in to Game Center, your nickname and score on Apple’s Game Center leaderboards (§ 2.5).
 
 ## 5. Legal basis and international transfers
 
