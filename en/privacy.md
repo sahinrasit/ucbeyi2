@@ -53,7 +53,7 @@ The Game has no server of its own.
 
 Unity’s privacy policy: <https://unity.com/legal/privacy-policy>
 
-### 2.2 In-app purchases: Apple and Unity In-App Purchasing
+### 2.2 In-app purchases: Apple, Google Play and Unity In-App Purchasing
 
 - Purchases are made on the App Store by **Apple**, and Apple takes the payment. Your card or payment details never reach us.
 - The Game runs purchases through Unity In-App Purchasing. At each launch and during purchase steps it sends technical events to Unity:
@@ -62,6 +62,12 @@ Unity’s privacy policy: <https://unity.com/legal/privacy-policy>
   working and measures them.
 
 Apple’s privacy policy: <https://www.apple.com/legal/privacy/>
+
+- **On Android**, purchases are made on Google Play by **Google** (Google Play Billing), and Google takes the payment. Your card or
+  payment details never reach us. In the Unity events above, the Android version and Google Play order details take the place of Apple’s
+  identifiers and the App Store transaction ID; no advertising ID is used on Android.
+
+Google’s privacy policy: <https://policies.google.com/privacy>
 
 ### 2.3 RevenueCat (RevenueCat, Inc.)
 

@@ -22,7 +22,7 @@ description: "Uç Beyi 2: Osmanlı Savaş Oyunu gizlilik politikası: hangi veri
   yürütmek (Apple, Unity, RevenueCat), oyunu iyileştirmek için **anonim kullanım ölçümü** (Google Analytics for Firebase; oyunun
   ayarlarından kapatılabilir), izin verirsen **bildirim** göndermek (Firebase Cloud Messaging) ve Game Center’a giriş yaptıysan
   başarılarını ve sıralama skorlarını Apple’a bildirmek (Apple Game Center).
-- Ödeme bilgilerin (kart vb.) bize hiç gelmez; ödemeyi Apple alır.
+- Ödeme bilgilerin (kart vb.) bize hiç gelmez; ödemeyi Apple (iPhone, iPad) ya da Google Play (Android) alır.
 
 ## 1. Cihazında tutulan bilgiler
 
@@ -51,7 +51,7 @@ olarak) işler. Oyunun kendisinin ayrı bir sunucusu yoktur.
 
 Unity’nin gizlilik politikası: <https://unity.com/legal/privacy-policy>
 
-### 2.2 Uygulama içi satın almalar: Apple ve Unity In-App Purchasing
+### 2.2 Uygulama içi satın almalar: Apple, Google Play ve Unity In-App Purchasing
 
 - Satın almalar App Store’da **Apple** tarafından yapılır ve ödemeyi Apple alır. Kart ya da ödeme bilgilerin bize gelmez.
 - Oyun satın almaları Unity In-App Purchasing ile yürütür. Bu altyapı, oyunun her açılışında ve satın alma adımlarında Unity’ye teknik
@@ -60,6 +60,12 @@ Unity’nin gizlilik politikası: <https://unity.com/legal/privacy-policy>
   almaların çalışmasını sağlamak ve ölçmek.
 
 Apple’ın gizlilik politikası: <https://www.apple.com/legal/privacy/>
+
+- **Android’de** satın almalar Google Play’de **Google** tarafından yapılır (Google Play Faturalandırma) ve ödemeyi Google alır. Kart ya da ödeme
+  bilgilerin bize gelmez. Yukarıdaki Unity olaylarında Apple’a özgü kimlikler ve App Store işlem kimliği yerine Android sürümü ve Google Play
+  sipariş bilgisi bulunur; IDFV yerine Android’de reklam kimliği **kullanılmaz**.
+
+Google’ın gizlilik politikası: <https://policies.google.com/privacy>
 
 ### 2.3 RevenueCat (RevenueCat, Inc.)
 
